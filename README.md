@@ -7,7 +7,19 @@
 <img width="1280" height="720" alt="readme_video" src="https://github.com/user-attachments/assets/ecde6b61-5567-4d98-9faa-bde8edffde05" alt="Banner" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+Hey! I'm **Jyoti Prasad**, a B.Tech Computer Science and Business Systems undergraduate **(2025–2029)**.
+
+I'm an aspiring Software Engineer driven by curiosity, creativity, and a passion for building things with technology. I enjoy turning ideas into projects, experimenting with new technologies, and learning through hands-on development.
+
+- 💻 Working with **Python, C, Java and C++**, while strengthening my computer science fundamentals.
+- 🤖 Exploring **Artificial Intelligence & Machine Learning** and their real-world applications.
+- 🧠 Exploring **Data Structures & Algorithms** and the **MERN stack**.
+- 🌱 Contributing to open source through **GirlScript Summer of Code (GSSoC'26)** and continuously looking for opportunities to collaborate.
+- ☁️ Exploring cloud technologies and developer ecosystems through the **AWS Student Builder Group**.
+
+Outside the terminal, I enjoy playing chess ♟️ — where strategy, patience, and thinking several moves ahead are just as important as they are in programming.
+
+**My goal:** To become a well-rounded Software Engineer, contribute meaningfully to open source, and build technology that solves real-world problems.
 
 
 ## 📊 GitHub Stats & Trophies
