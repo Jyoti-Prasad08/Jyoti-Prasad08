@@ -1,4 +1,6 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Jyoti Prasad</h1>
+<!-- <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Jyoti Prasad</h1> -->
+
+<img width="1000" height="100" alt="jyoti-github-header" src="https://github.com/user-attachments/assets/bbd78fc5-5f23-46cb-8c85-482530dc16af" />
 
 
 <!-- <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" /> -->
