@@ -11,11 +11,11 @@ Hey! I'm **Jyoti Prasad**, a B.Tech Computer Science and Business Systems underg
 
 I'm an aspiring Software Engineer driven by curiosity, creativity, and a passion for building things with technology. I enjoy turning ideas into projects, experimenting with new technologies, and learning through hands-on development.
 
-- 💻 Working with **Python, C, Java and C++**, while strengthening my computer science fundamentals.
-- 🤖 Exploring **Artificial Intelligence & Machine Learning** and their real-world applications.
-- 🧠 Exploring **Data Structures & Algorithms** and the **MERN stack**.
-- 🌱 Contributing to open source through **GirlScript Summer of Code (GSSoC'26)** and continuously looking for opportunities to collaborate.
-- ☁️ Exploring cloud technologies and developer ecosystems through the **AWS Student Builder Group**.
+-  Working with **Python, C, Java and C++**, while strengthening my computer science fundamentals.
+-  Exploring **Artificial Intelligence & Machine Learning** and their real-world applications.
+-  Exploring **Data Structures & Algorithms** and the **MERN stack**.
+-  Contributing to open source through **GirlScript Summer of Code (GSSoC'26)** and continuously looking for opportunities to collaborate.
+-  Exploring cloud technologies and developer ecosystems through the **AWS Student Builder Group**.
 
 Outside the terminal, I enjoy playing chess ♟️ — where strategy, patience, and thinking several moves ahead are just as important as they are in programming.
 
